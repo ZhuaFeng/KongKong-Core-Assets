@@ -1,6 +1,6 @@
 {
-    "version": "0.0.0.49",
+    "version": "0.0.0.50",
     "url": "https://github.com/ZhuaFeng/KongKong-Core-Assets/releases/download/Version/KongKongAssistant_beta.exe",
-    "notes": "1.音效優化 <br>2.設定UI調整",
-    "force_update": false
+    "notes": "Rust Go",
+    "force_update": true
 }
