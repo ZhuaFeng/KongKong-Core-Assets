@@ -1,6 +1,6 @@
 {
-    "version": "0.0.0.52",
+    "version": "0.0.0.53",
     "url": "https://github.com/ZhuaFeng/KongKong-Core-Assets/releases/download/Version/KongKongAssistant_beta.exe",
-    "notes": "新增技能倒數 提示音自訂",
+    "notes": "修復部分小錯誤",
     "force_update": true
 }
