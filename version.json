@@ -1,6 +1,6 @@
 {
-    "version": "0.0.0.53",
+    "version": "0.0.0.54",
     "url": "https://github.com/ZhuaFeng/KongKong-Core-Assets/releases/download/Version/KongKongAssistant_beta.exe",
-    "notes": "修復部分小錯誤",
+    "notes": "更新啟動動畫",
     "force_update": true
 }
