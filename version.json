@@ -1,7 +1,7 @@
 {
-  "version": "0.0.0.55",
-  "url": "https://github.com/ZhuaFeng/KongKong-Core-Assets/releases/download/.../KongKongAssistant_beta.exe",
-  "sha256": "e13831767d9daa68ab36bf802a641d2dcbb25c30ee28b4d2cf7318ba2efd9bf2",
-  "notes": "...",
+  "version": "0.0.0.56",
+  "url": "https://github.com/ZhuaFeng/KongKong-Core-Assets/releases/download/Version/KongKongAssistant_beta.exe",
+  "sha256": "6c4ee335a6294bac20e3f2a976f7f982de6b73c1ef0c424f00ae9f6df87378f8",
+  "notes": "播放器全面升級（無縫切歌、前後靜音略過、ReplayGain 響度平衡與防爆音、多編碼與雙語歌詞、音訊裝置分流與雙路監聽、OBS 純音樂頁與串流隱私模式）與資安強化。",
   "force_update": false
 }
