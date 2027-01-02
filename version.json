@@ -1,7 +1,7 @@
 {
-  "version": "0.0.0.56",
+  "version": "0.0.0.57",
   "url": "https://github.com/ZhuaFeng/KongKong-Core-Assets/releases/download/Version/KongKongAssistant_beta.exe",
   "sha256": "6c4ee335a6294bac20e3f2a976f7f982de6b73c1ef0c424f00ae9f6df87378f8",
-  "notes": "話不多說 更新就對了",
+  "notes": "提升辨識速度 減少辨識數值誤差",
   "force_update": false
 }
